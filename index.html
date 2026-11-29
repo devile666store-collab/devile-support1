@@ -13,7 +13,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0c'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23ece8e1'%3ED%3C/text%3E%3Ccircle cx='47' cy='45' r='3' fill='%238a1f35'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ruslan+Display&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#0b0b0c;
@@ -24,7 +24,7 @@
   --muted:#8d8a85;
   --wine:#8a1f35;
   --wine-soft:#5e1524;
-  --serif:'Ruslan Display','Iowan Old Style','Palatino Linotype',Georgia,serif;
+  --serif:'Playfair Display','Iowan Old Style','Palatino Linotype',Georgia,serif;
   --sans:'Jost',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
   --pad:clamp(22px,5vw,64px);
 }
@@ -52,7 +52,7 @@ a{color:inherit;text-decoration:none}
 /* шапка */
 header{padding:clamp(22px,4vw,38px) 0;border-bottom:1px solid var(--line)}
 header .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
-.logo{font-family:var(--serif);font-weight:400;font-size:1.5rem;letter-spacing:.1em}
+.logo{font-family:var(--serif);font-weight:400;font-size:1.4rem;letter-spacing:.12em}
 .logo i{font-style:normal;color:var(--wine)}
 .tag{font-size:.68rem;letter-spacing:.32em;color:var(--muted);text-transform:uppercase}
 
@@ -61,10 +61,10 @@ header .wrap{display:flex;justify-content:space-between;align-items:baseline;gap
 .eyebrow{font-size:.7rem;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-bottom:clamp(22px,4vw,38px);display:flex;align-items:center;gap:14px}
 .eyebrow::before{content:"";width:38px;height:1px;background:var(--wine)}
 h1{
-  font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:0;
-  font-size:clamp(2.5rem,8.2vw,6.2rem);
+  font-family:var(--serif);font-weight:400;line-height:1.06;letter-spacing:-.025em;
+  font-size:clamp(2.4rem,7.6vw,6rem);
 }
-h1 em{font-style:normal;color:var(--wine);font-weight:400}
+h1 em{font-style:italic;color:var(--wine);font-weight:400}
 .hero-grid{display:grid;grid-template-columns:1fr;gap:34px;margin-top:clamp(36px,6vw,70px);max-width:560px}
 .hero p{color:#b9b5ae;font-size:1.02rem}
 .hero p b{font-weight:400;color:var(--milk)}
@@ -75,7 +75,7 @@ h1 em{font-style:normal;color:var(--wine);font-weight:400}
 /* секции */
 section{padding:clamp(60px,9vw,120px) 0;border-top:1px solid var(--line)}
 .label{font-size:.7rem;letter-spacing:.34em;text-transform:uppercase;color:var(--wine);margin-bottom:22px}
-h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,4.6vw,3.2rem);line-height:1.15;letter-spacing:0}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.15;letter-spacing:-.015em}
 
 /* поддержка */
 .support-box{
@@ -113,8 +113,8 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,4.6vw,3.2rem)
 /* цитата */
 .quote{text-align:center;padding:clamp(80px,13vw,170px) 0}
 blockquote{
-  font-family:var(--serif);font-style:normal;font-weight:400;
-  font-size:clamp(1.7rem,4.4vw,3.1rem);line-height:1.25;max-width:21ch;margin:0 auto;
+  font-family:var(--serif);font-style:italic;font-weight:400;
+  font-size:clamp(1.6rem,4.2vw,3rem);line-height:1.25;max-width:22ch;margin:0 auto;
 }
 blockquote::before{content:"";display:block;width:1px;height:56px;background:var(--wine);margin:0 auto 38px}
 .sign{margin-top:44px;font-size:.68rem;letter-spacing:.36em;color:var(--muted);text-transform:uppercase}
