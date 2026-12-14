@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DEVILE. — немного тьмы, много любви</title>
+<meta name="description" content="Егор Девиль. стихи, съёмки и мои проекты — AdminReserve, Chatroom Datings и CourierRecrut.">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:title" content="DEVILE.">
+<meta property="og:description" content="немного тьмы. много любви. стихи и проекты Егора Девиля.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://devile666store-collab.github.io/devile-support1/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0c'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23ece8e1'%3ED%3C/text%3E%3Ccircle cx='47' cy='45' r='3' fill='%238a1f35'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0b0c;
+  --graphite:#151517;
+  --graphite-2:#1c1c1f;
+  --line:rgba(236,232,225,.12);
+  --milk:#ece8e1;
+  --muted:#8d8a85;
+  --wine:#a62d46;
+  --rose:#db8394;
+  --wine-soft:#5e1524;
+  --serif:'Playfair Display','Iowan Old Style','Palatino Linotype',Georgia,serif;
+  --sans:'Jost',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --pad:clamp(22px,5vw,64px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--milk);font-family:var(--sans);font-weight:300;
+  line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background-image:
+    radial-gradient(60vw 50vh at 85% -10%,rgba(138,31,53,.16),transparent 70%),
+    radial-gradient(50vw 40vh at -10% 60%,rgba(138,31,53,.07),transparent 70%);
+  background-attachment:fixed;
+}
+/* зерно */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--wine);color:var(--milk)}
+:focus-visible{outline:2px solid var(--rose);outline-offset:5px}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+
+/* шапка */
+header{padding:clamp(14px,2.4vw,26px) 0;border-bottom:1px solid var(--line)}
+header .wrap,nav{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{font-family:var(--serif);font-weight:400;font-size:1.4rem;letter-spacing:.12em}
+.logo i{font-style:normal;color:var(--wine)}
+nav{gap:clamp(15px,4vw,42px);font-size:.97rem;letter-spacing:.045em}
+nav a{padding:10px 0;color:#d4cfc8;transition:color .25s}
+nav a:hover,.intro-link:hover{color:var(--rose)}
+@media(max-width:390px){.logo{font-size:1.1rem}nav{font-size:.87rem;letter-spacing:0}}
+
+/* главный экран */
+.hero{position:relative;padding:clamp(52px,8vw,108px) 0 clamp(48px,7vw,88px)}
+.eyebrow{font-size:.7rem;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-bottom:clamp(22px,4vw,38px);display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:38px;height:1px;background:var(--wine)}
+h1{
+  font-family:var(--serif);font-weight:400;line-height:1.06;letter-spacing:-.025em;
+  font-size:clamp(2.4rem,7.6vw,6rem);
+}
+h1 em{font-style:italic;color:#b83852;font-weight:400}
+.hero-grid{margin-top:clamp(30px,4vw,46px);max-width:540px}
+.hero p{color:#c6c1ba;font-size:1.1rem;text-wrap:pretty}
+.hero p b{font-weight:400;color:var(--milk)}
+.intro-link{border-bottom:1px solid var(--wine);color:var(--milk)}
+.eye{position:absolute;right:-2%;top:16%;width:35%;pointer-events:none}
+@media(max-width:960px){.eye{top:12%;width:34%}.hero-grid{max-width:67%}}
+@media(max-width:720px){
+  .eye{width:24%;top:6px;right:-1%}
+  .eyebrow{max-width:74%;font-size:.61rem;letter-spacing:.23em;gap:9px}
+  .eyebrow::before{width:22px;flex:none}
+  .hero-grid{max-width:none}
+  h1{font-size:clamp(2rem,11.8vw,4.7rem)}
+  .hero p{font-size:1rem}
+}
+
+/* секции */
+section{padding:clamp(60px,9vw,120px) 0;border-top:1px solid var(--line)}
+.label{font-size:.7rem;letter-spacing:.31em;text-transform:uppercase;color:var(--rose);margin-bottom:18px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.15;letter-spacing:-.015em}
+
+/* проекты */
+#projects{background:radial-gradient(ellipse at 10% 12%,#72193118,transparent 58%)}
+#projects h2 em{font-weight:400;color:#c34861}
+.works{margin-top:clamp(28px,4vw,50px);border-bottom:1px solid var(--line)}
+.work{
+  display:grid;grid-template-columns:4% 32% 1fr 30px;column-gap:3%;align-items:center;
+  padding:clamp(24px,3vw,36px) 0;border-top:1px solid var(--line);
+  transition:background .3s;
+}
+.work-no{font:italic 1.05rem var(--serif);color:var(--rose)}
+.work-name{font:400 clamp(1.48rem,2.8vw,2.1rem)/1.28 var(--serif);letter-spacing:-.025em;display:block}
+.work-meta{display:block;color:#a8a39f;font-size:.88rem;letter-spacing:.04em;margin-top:8px}
+.work-copy{font-size:1.03rem;color:#c7c3bd;line-height:1.55;max-width:47ch;text-wrap:pretty}
+.work-icon{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.2;transition:transform .3s,color .3s}
+.work:is(:hover,:focus-visible) .work-icon{color:var(--rose)}
+.work:is(:hover,:focus-visible) .work-meta{color:var(--milk)}
+a.work:hover .work-icon{transform:translate(3px,-3px)}
+@media(max-width:760px){
+  .work{grid-template-columns:27px 1fr 24px;column-gap:12px;row-gap:14px}
+  .work-icon{grid-column:3;grid-row:1;width:24px}
+  .work-copy{grid-column:2/-1;font-size:.98rem}
+  .work-meta{margin-top:5px}
+  .work-name{font-size:clamp(1.25rem,6.6vw,1.8rem)}
+}
+
+/* поддержка */
+.support-box{
+  margin-top:clamp(30px,5vw,56px);display:grid;gap:clamp(28px,5vw,60px);align-items:end;
+  grid-template-columns:1fr;
+}
+@media(min-width:860px){.support-box{grid-template-columns:1.2fr .8fr}}
+.support-box p{font-family:var(--sans);font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.7;color:#cfcbc4;font-weight:300;max-width:36ch}
+.btn-col{display:flex;flex-direction:column;gap:14px}
+.btn{
+  position:relative;display:flex;justify-content:space-between;align-items:center;gap:20px;
+  padding:22px 28px;border:1px solid var(--wine);background:linear-gradient(120deg,var(--wine-soft),#2a0b13);
+  font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;font-weight:400;color:var(--milk);
+  transition:background .4s,border-color .4s,transform .4s;overflow:hidden;
+}
+.btn svg{width:22px;height:22px;flex:none;transition:transform .4s}
+.btn:hover{background:var(--wine);transform:translateY(-2px)}
+.btn:hover svg{transform:translateX(5px)}
+.note{font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+
+/* соцсети */
+.socials{margin-top:clamp(34px,5vw,56px)}
+.socials .cap{font-size:.68rem;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{
+  display:inline-flex;align-items:center;gap:10px;color:#fff;font-size:.95rem;letter-spacing:.08em;
+  padding:13px 22px;border:1px solid rgba(255,255,255,.38);background:rgba(255,255,255,.03);
+  transition:background .35s,border-color .35s,transform .35s;
+}
+.chip svg{width:14px;height:14px;transition:transform .35s}
+.chip:hover,.chip:focus-visible{background:var(--wine);border-color:var(--wine);transform:translateY(-2px)}
+.chip:hover svg{transform:translate(2px,-2px)}
+@media(max-width:530px){
+  .chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .chip{padding:12px 4px;justify-content:center;gap:5px;font-size:.85rem;letter-spacing:.015em}
+}
+@media(max-width:355px){.chips{grid-template-columns:repeat(2,1fr)}}
+
+/* цитата */
+.quote{text-align:center;padding:clamp(80px,13vw,170px) 0}
+blockquote{
+  font-family:var(--serif);font-style:italic;font-weight:400;
+  font-size:clamp(1.6rem,4.2vw,3rem);line-height:1.25;max-width:22ch;margin:0 auto;
+}
+blockquote::before{content:"";display:block;width:1px;height:56px;background:var(--wine);margin:0 auto 38px}
+.sign{margin-top:44px;font-size:.68rem;letter-spacing:.36em;color:var(--muted);text-transform:uppercase}
+
+footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+/* появление */
+.rv.pending{opacity:0;transform:translateY(14px)}
+.rv{transition:opacity .65s ease,transform .65s ease}
+.rv.pending:focus-within{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="DEVILE.">DEVILE<i>.</i></a>
+    <nav aria-label="разделы страницы">
+      <a href="#projects">проекты</a>
+      <a href="#support">поддержать</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="wrap">
+    <div class="hero">
+      <svg class="eye" viewBox="0 0 360 360" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="aura">
+            <stop stop-color="#9f213d" stop-opacity=".35"/>
+            <stop offset="1" stop-color="#6b1027" stop-opacity="0"/>
+          </radialGradient>
+          <path id="spark" d="M0-12Q1-1 8 0Q1 1 0 12Q-1 1-8 0Q-1-1 0-12Z"/>
+          <g id="rays" stroke="currentColor">
+            <path d="M180 110V50M173 113L168 83M166 111L157 66M159 114L151 92M153 115L139 82M145 118L117 62M138 121L121 97M131 124L102 86M125 127L107 109M118 131L88 102M111 135L95 122M104 139L65 111M98 143L84 135M91 148L59 130M85 153L67 145M78 157L45 144"/>
+          </g>
+          <g id="lashes">
+            <use href="#rays"/><use href="#rays" transform="translate(360 0) scale(-1 1)"/>
+          </g>
+        </defs>
+        <circle cx="180" cy="180" r="180" fill="url(#aura)"/>
+        <g stroke="#c96072" stroke-width=".8">
+          <circle cx="180" cy="180" r="131" stroke-dasharray="1 5" opacity=".8"/>
+          <circle cx="180" cy="180" r="106" opacity=".45"/>
+          <path d="M180 9V100M180 260V351M12 180H348"/>
+          <ellipse cx="180" cy="180" rx="173" ry="78" transform="rotate(-32 180 180)" opacity=".55"/>
+          <ellipse cx="180" cy="180" rx="173" ry="78" transform="rotate(32 180 180)" opacity=".55"/>
+        </g>
+        <g color="#df8c99" stroke-width=".95" opacity=".74">
+          <use href="#lashes"/>
+          <use href="#lashes" transform="translate(0 360) scale(1 -1)"/>
+        </g>
+        <path d="M42 180Q180 63 318 180Q180 297 42 180Z" fill="#160d10" stroke="#c36b7b"/>
+        <path d="M42 180Q180 70 318 180Q180 83 42 180M42 180Q180 290 318 180Q180 280 42 180" fill="#d69099"/>
+        <circle cx="180" cy="180" r="48" fill="url(#aura)" stroke="#d58791"/>
+        <circle cx="180" cy="180" r="36" stroke="#b53e58" stroke-width="16" stroke-dasharray=".8 2.34"/>
+        <circle cx="180" cy="180" r="24" fill="#0b090b" stroke="#d19b9c"/>
+        <g fill="#f3ddd4">
+          <use href="#spark" transform="translate(180 180) scale(1.7 2.4)"/>
+          <use href="#spark" transform="translate(180 38) scale(.95)"/>
+          <use href="#spark" transform="translate(180 322) scale(.95)"/>
+          <use href="#spark" x="48" y="106"/><use href="#spark" x="312" y="254"/>
+          <use href="#spark" transform="translate(43 237) scale(.7)"/>
+          <use href="#spark" transform="translate(317 123) scale(.7)"/>
+          <use href="#spark" transform="translate(104 54) scale(.44)"/>
+          <use href="#spark" transform="translate(256 306) scale(.44)"/>
+          <use href="#spark" transform="translate(275 63) scale(.64)"/>
+          <use href="#spark" transform="translate(85 297) scale(.64)"/>
+        </g>
+      </svg>
+      <div class="eyebrow rv">личное пространство автора</div>
+      <h1 class="rv">немного тьмы.<br><em>много любви.</em></h1>
+      <div class="hero-grid rv">
+        <p>привет! я <b>Егор Девиль</b>. пишу стихи, снимаюсь как модель и создаю <a class="intro-link" href="#projects">ботов для Telegram</a>. здесь я собираю всё, чем живу и чем хочу поделиться с тобой.</p>
+      </div>
+      <div class="socials rv">
+        <div class="cap">найти меня</div>
+        <div class="chips">
+        <a class="chip" href="https://t.me/egorsykadevile" target="_blank" rel="noopener noreferrer">tg<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="chip" href="https://t.me/heavylungspoem" target="_blank" rel="noopener noreferrer">poetry<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="chip" href="https://t.me/loveandpeacemeow" target="_blank" rel="noopener noreferrer">chat<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="chip" href="https://www.instagram.com/egorsykadevile/?hl=ru" target="_blank" rel="noopener noreferrer">instagram<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="chip" href="https://www.threads.com/@egorsykadevile" target="_blank" rel="noopener noreferrer">threads<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="chip" href="https://www.tiktok.com/@egordevile" target="_blank" rel="noopener noreferrer">tiktok<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="label">автор · Егор Девиль</div>
+      <h2 id="projects-title">мои <em>проекты.</em></h2>
+      <div class="works">
+        <a class="work" href="https://t.me/admreserve_bot" target="_blank" rel="noopener noreferrer">
+          <span class="work-no" aria-hidden="true">01</span>
+          <span><span class="work-name">AdminReserve</span><span class="work-meta">@admreserve_bot</span></span>
+          <span class="work-copy">управляющие компьютерных клубов публикуют свободные смены. ты выбираешь подработку в своём городе и откликаешься в боте.</span>
+          <svg class="work-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M6 4h14v14"/></svg>
+        </a>
+        <a class="work" href="https://t.me/chatroom_dating_bot" target="_blank" rel="noopener noreferrer">
+          <span class="work-no" aria-hidden="true">02</span>
+          <span><span class="work-name">Chatroom Datings</span><span class="work-meta">@chatroom_dating_bot</span></span>
+          <span class="work-copy">знакомства в Telegram с тестом на совместимость. если симпатия взаимна, можно начать разговор, не раскрывая свои контакты.</span>
+          <svg class="work-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M6 4h14v14"/></svg>
+        </a>
+        <a class="work" href="https://t.me/courier_jobs_bot" target="_blank" rel="noopener noreferrer">
+          <span class="work-no" aria-hidden="true">03</span>
+          <span><span class="work-name">CourierRecrut</span><span class="work-meta">@courier_jobs_bot</span></span>
+          <span class="work-copy">бот для тех, кто хочет работать курьером. выбираешь город и способ доставки, получаешь ссылку на анкету.</span>
+          <svg class="work-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M6 4h14v14"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="support">
+    <div class="wrap">
+      <div class="label rv">поддержка</div>
+      <h2 class="rv">поддержать моё творчество.</h2>
+      <div class="support-box rv">
+        <p>если тебе откликается то, что я делаю, ты можешь поддержать мои проекты небольшим донатом. это не обязанность, а способ сказать: продолжай. спасибо, что ты здесь.</p>
+        <div class="btn-col">
+          <a class="btn" href="https://web.tribute.tg/d/VbB" target="_blank" rel="noopener noreferrer">
+            <span>поддержать</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg>
+          </a>
+          <div class="note">разовая поддержка · откроется tribute</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <div class="wrap">
+      <blockquote class="rv">любовь может стать началом совершенно другой жизни</blockquote>
+      <div class="sign rv">thank you for being here · devile</div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>devile.</span>
+    <span>art · thoughts · love</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.remove('pending');io.unobserve(en.target)}
+    });
+  },{rootMargin:'60px 0px'});
+  els.forEach(function(e){
+    if(e.getBoundingClientRect().top>window.innerHeight){e.classList.add('pending');io.observe(e)}
+  });
+})();
+</script>
+</body>
+</html>
